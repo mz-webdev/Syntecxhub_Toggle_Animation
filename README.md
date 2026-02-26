@@ -1,7 +1,7 @@
 # 🌐 Syntecxhub Internship Task: Modern Dark/Light UI
 
-[![Live Demo](https://img.shields.io/badge/DEMO-Live%20Preview-brightgreen?style=for-the-badge&logo=google-chrome&logoColor=white)](https://your-live-link-here.com)
-[![GitHub Repository](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](#)
+[![Live Demo](https://img.shields.io/badge/DEMO-Live%20Preview-brightgreen?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mz-webdev.github.io/Syntecxhub_Toggle_Animation/).
+[![GitHub Repository](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mz-webdev/Syntecxhub_Toggle_Animation)
 
 ---
 
@@ -9,7 +9,7 @@
 This project is a high-performance, responsive **Hero Section** built with a custom **Dark/Light Mode toggle**. Developed specifically for the **Syntecxhub Internship Task**, it focuses on clean code architecture and seamless UI transitions.
 
 ### 🔗 Live URL
-You can view the live project here: [https://your-live-link-here.com](https://your-live-link-here.com)
+You can view the live project here: [https://mz-webdev.github.io/Syntecxhub_Toggle_Animation/](https://mz-webdev.github.io/Syntecxhub_Toggle_Animation/)
 
 ---
 
